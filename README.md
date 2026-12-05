@@ -1482,8 +1482,8 @@ This package follows Apple's Human Interface Guidelines for iOS and Material Des
 
 ## Requirements
 
-- Flutter SDK: >=1.17.0
-- Dart SDK: ^3.9.2
+- Flutter SDK: >=3.44.0
+- Dart SDK: ^3.12.0
 - iOS deployment target: 15.0 or higher
 
 ## Contributing

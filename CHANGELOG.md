@@ -1,6 +1,8 @@
 # Changelog
 
 ## [Unreleased]
+* **IMPROVEMENT**: Android: the plugin migrates to built-in Kotlin and no longer applies the Kotlin Gradle Plugin, so Flutter 3.50 stops listing it in the "plugins that apply Kotlin Gradle Plugin (KGP)" warning. Kotlin is compiled by AGP 9's built-in Kotlin, or by KGP, which Flutter applies to plugins when the app sets `android.builtInKotlin=false`
+  * Requires Flutter 3.44 / Dart 3.12 or later
 * **FIX**: iPhone Duo: a detail pane built inside the tab scaffold (a two-pane layout, nothing pushed) kept the tab bar hidden once it became the chrome owner, because the owner lookup only recognised shell routes around a nested navigator. A pane on the tab scaffold's own route now keeps the tab bar; pages pushed above the tabs still hide it (reported and diagnosed by @monster-echo, #173)
 * **NEW**: `AdaptiveAppBarAction.badgeCount` puts a count badge on a toolbar action: the native glass capsule draws it in the iPhone Duo bar ("99+" above 99), and iOS 18 and Android draw an `AdaptiveBadge` on the icon. The horizontal iOS 26 toolbar ignores it, as `UIBarButtonItem` has no badge. Null or 0 shows nothing (@keithcheehui, #174)
 
